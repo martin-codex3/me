@@ -6,6 +6,9 @@
     --color-primary-main: #764EDD;
     --color-primary-main-text: #000000;
     --color-primary-main-hover: #B89CFF;
+    --color-primary-light-purple: #fdf1ff;
+    --color-primary-main-gray: #e6e6e6;
+    --color-primary-slight-black: #1a1a1a;
 }
 
 @font-face {
