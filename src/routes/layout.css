@@ -2,12 +2,15 @@
 @plugin '@tailwindcss/forms';
 
 @theme {
-    --font-primary-main: Google-Sans
+    --font-primary-main: Google-Sans;
+    --color-primary-main: #764EDD;
+    --color-primary-main-text: #000000;
+    --color-primary-main-hover: #B89CFF;
 }
 
 @font-face {
     font-family: Google-Sans;
-    src: url("/fonts/GoogleSans-Regular.ttf");
+    src: url("/fonts/GoogleSans-Medium.ttf");
     font-weight: 500, 900;
     font-style: normal;
 }

@@ -51,9 +51,12 @@
 <nav
 	class="main__navigation flex items-center justify-between border-b border-gray-300 w-full"
 >
-	<div class="site__logo"></div>
+	<div class="site__logo">
+		<h1>stride tech</h1>
+	</div>
+
 	<div class="site__links">
-		<ul>
+		<ul class="flex items-center gap-2">
 			{#each mainLinks as link (link.label)}
 				<li>
 					<a href={link.to} class="flex items-center justify-center">
