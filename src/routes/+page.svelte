@@ -1,6 +1,7 @@
 <script lang="ts">
     import Apps from "#lib/components/Apps.svelte";
     import ChooseUs from "#lib/components/ChooseUs.svelte";
+    import Results from "#lib/components/Results.svelte";
     import Technologies from "#lib/components/Technologies.svelte";
 </script>
 
@@ -46,4 +47,5 @@
     <Technologies />
     <ChooseUs />
     <Apps />
+    <Results />
 </div>

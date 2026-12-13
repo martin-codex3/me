@@ -64,7 +64,7 @@
 					<a
 						href={link.to}
 						class={[
-							"flex items-center justify-center hover:bg-primary-main-gray rounded-lg p-2",
+							"flex items-center justify-center hover:bg-primary-main-gray rounded-xl p-2",
 							page.url.pathname.startsWith(link.to)
 								? "bg-primary-main-gray"
 								: "",
